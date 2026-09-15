@@ -5,7 +5,7 @@ Vous pouvez aussi retrouvez les application sur mon profil numworks:
 https://my.numworks.com/python/itzrayanis/
 
 ## Applications
-### [Paint](https://my.numworks.com/python/itzrayanis/paint) 
+### [Paint](https://my.numworks.com/python/yanis-lus/paint) 
 Application de dessin avancé.
 > Les menu du programme utilise une nouvelle version non publié de la fonction de dialog
 #### Commandes:
@@ -35,7 +35,7 @@ Vous pouvez modifier les variables suivantes:
 </details>
 
 ## Applications
-### [Game Of Life](https://my.numworks.com/python/itzrayanis/gameoflife) 
+### [Game Of Life](https://my.numworks.com/python/yanis-lus/gameoflife) 
 Jeu de la vie de conway.
 > (Utilise la même base que le programme de dessin)
 #### Commandes:
