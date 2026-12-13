@@ -1,0 +1,24 @@
+name: Build Paint NWA
+on:
+  push:
+    branches: [feature/paint-native-nwa]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ARM toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-arm-none-eabi libnewlib-arm-none-eabi make nodejs npm
+      - name: Build NWA
+        run: make -C app/paint_nwa clean build
+      - name: Upload NWA
+        uses: actions/upload-artifact@v4
+        with:
+          name: Paint-N120-Epsilon
+          path: app/paint_nwa/target/paint.nwa
+          if-no-files-found: error
