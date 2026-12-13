@@ -1,0 +1,1 @@
+The Paint NWA binary is built by the Build Paint NWA GitHub Actions workflow. Download the Paint-N120-Epsilon artifact from the latest successful run.
